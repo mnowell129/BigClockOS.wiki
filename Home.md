@@ -2,6 +2,8 @@ Welcome to the BigClockOS wiki!
 
 17-Jan-2020 The PCB is in revision 2, and the code is basically complete. The Current design will drive 1 - 2x5 panel, or 2 -1x4 panels displays with either 1/16 scan or 1/8 scan organization. Two different 1/8 scan types (something and version 2.0) are supported. The displays can be inverted via software for easier mounting.
 
+The current parts cost for a 2x5 big display is ~$340 for everything except an enclosure. This includes all the shipping costs. This is ready to go except a data cable and a 12 volt supply (usually a car battery). 
+
 The system uses these displays for now OS-P6-32X32-8S. The actual part number stamped on the panel is P6-3535-8S-HL2.0. The controller is a STMicro Nucleo-F446RE board. This is mounted to a custom PCB to make the connections to the panels, the RS485 receiver, and the optional XBee radio.
 
 The RS485 receive is a small board that is available from Amazon or other vendors. For example : https://www.amazon.com/gp/product/B00NIOLNAG/ref=ppx_yo_dt_b_asin_title_o08_s01?ie=UTF8&psc=1
