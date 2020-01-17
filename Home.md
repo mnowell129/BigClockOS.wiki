@@ -13,7 +13,7 @@ The display takes input from 3 inputs all the time. Input 1 is the RS485 board @
 My preference is the RS485 option because it allows for a long cable between the controller/PC and the display that has only a two wire interface with no ground. This isolates the electrical noise from the PA system. It's easy enough to solder a FTDI cable to one of the little 485 boards to make something that works from a laptop and allows the actual display to be a long distance away.
 Optionally there are many radio solutions for transmitting the data remotely.
 
-The firmware in the controller accepts three protocols, the MBT native protocol, the legacy GliderScore Display Interface protocol and the new GliderScore Display Interface protocol. 
-To configure the display as one big display or two small ones, or to switch orientation or panel type the blue button is pressed. Each time it is pressed it repaints the display with a test display. Once the correct configuration a greater than 1 second press and release will commit the configuration to internal flash and not need to be done again.
+The firmware in the controller accepts three protocols, the MBT native protocol, the legacy GliderScore protocol and the new GliderScore protocol. 
+To configure the display as one big display or two small ones, or to switch orientation or panel type the blue button is pressed. Each time it is pressed it repaints the display with a test display. Once the correct configuration is selected, a greater than 1 second press and release will commit the configuration to internal flash and not need to be done again.
 
 More details to follow.
