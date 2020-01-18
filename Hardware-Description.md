@@ -1,2 +1,2 @@
-![Schematic]([[Documentation/BigDisplyBack.jpg]])
+[[Documentation/BigDisplyBack.jpg]]
 coming soon
