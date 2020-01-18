@@ -1,2 +1,2 @@
-![]([[Documentation/Schematic.png]])
+![]([[/Documentation/Schematic.png]])
 coming soon
